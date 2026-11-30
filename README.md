@@ -30,7 +30,7 @@
 | Followers | <!--TOTAL_FOLLOWERS-->62<!--/TOTAL_FOLLOWERS--> |
 | Views (14 days) | <!--TOTAL_VIEWS-->53<!--/TOTAL_VIEWS--> |
 
-<sub>Last updated: <!--LAST_UPDATED-->2026-11-29<!--/LAST_UPDATED--></sub>
+<sub>Last updated: <!--LAST_UPDATED-->2026-11-30<!--/LAST_UPDATED--></sub>
 
 ---
 
@@ -47,10 +47,9 @@ Want to see growth trends and historical data? Check out my **interactive metric
 <!--TOP_REPOS_START-->
 | Repository | Views |
 |------------|-------|
-| agentic-sdlc | 32 |
-| swe-agent-skills | 16 |
+| agentic-sdlc | 35 |
+| swe-agent-skills | 15 |
 | mhihasan | 2 |
-| advent-of-code | 2 |
 | serverless-plugin-aws-alerts | 1 |
 <!--TOP_REPOS_END-->
 
