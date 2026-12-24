@@ -28,9 +28,9 @@
 | Forks | <!--TOTAL_FORKS-->0<!--/TOTAL_FORKS--> |
 | Watchers | <!--TOTAL_WATCHERS-->0<!--/TOTAL_WATCHERS--> |
 | Followers | <!--TOTAL_FOLLOWERS-->60<!--/TOTAL_FOLLOWERS--> |
-| Views (14 days) | <!--TOTAL_VIEWS-->57<!--/TOTAL_VIEWS--> |
+| Views (14 days) | <!--TOTAL_VIEWS-->43<!--/TOTAL_VIEWS--> |
 
-<sub>Last updated: <!--LAST_UPDATED-->2026-12-23<!--/LAST_UPDATED--></sub>
+<sub>Last updated: <!--LAST_UPDATED-->2026-12-24<!--/LAST_UPDATED--></sub>
 
 ---
 
@@ -48,7 +48,7 @@ Want to see growth trends and historical data? Check out my **interactive metric
 | Repository | Views |
 |------------|-------|
 | agentic-sdlc | 33 |
-| swe-agent-skills | 20 |
+| swe-agent-skills | 6 |
 | advent-of-code | 3 |
 | langchain-community | 1 |
 <!--TOP_REPOS_END-->
